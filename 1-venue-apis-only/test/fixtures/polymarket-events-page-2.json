@@ -1,0 +1,176 @@
+{
+ "events": [
+  {
+   "id": "16263",
+   "title": "Macron out by...?",
+   "markets": [
+    {
+     "id": "517231",
+     "question": "Macron out in 2025?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"76829103262452682809495706312303596619517678311126635179788744002179270771878\", \"64363447502273727810951885622300334984823192995733592399845260605779604346480\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2026-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if Emmanuel Macron ceases to be President of France for any length of time between January 2 and December 31, 2025, 11:59 PM ET (inclusive). Otherwise, this market will resolve to \"No\".\n\nIf Macron departs from office before the expiry date, the market should resolve immediately.\n\nThe primary resolution source for this market will be information from the government of France, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "2694508",
+     "question": "Macron out by July 31, 2026?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"28543399540889573521326455114444614843465304193358852739098843595402438285283\", \"64737144597035632498370333432882203102562861720967881889541302920852035334778\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2026-08-01T03:59:00Z",
+     "description": "This market will resolve to \"Yes\" if Emmanuel Macron ceases to be President of France for any length of time between market creation and July 31, 2026, 11:59 PM ET (inclusive). Otherwise, this market will resolve to \"No\".\n\nIf Macron departs from office before the expiry date, the market should resolve immediately.\n\nThe primary resolution source for this market will be information from the government of France, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "597964",
+     "question": "Macron out by June 30, 2026?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"16201530957950630406397949502319734794139620443510795733205872225099141120819\", \"22488814055465212843401871684243737932656687199587127613893702721105723939237\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2026-07-01T03:59:00Z",
+     "description": "This market will resolve to \"Yes\" if Emmanuel Macron ceases to be President of France for any length of time between September 14, 2025, and June 30, 2026, 11:59 PM ET (inclusive). Otherwise, this market will resolve to \"No\".\n\nIf Macron departs from office before the expiry date, the market should resolve immediately.\n\nThe primary resolution source for this market will be information from the government of France, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "3206940",
+     "question": "Macron out by December 31, 2026?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"92851423033817768518321486213778110446684071477423410956369859539830113572619\", \"58364840349378772688107584033558046878148460808736792786882559349343926878328\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if Emmanuel Macron ceases to be President of France for any length of time between market creation and December 31, 2026, 11:59 PM ET (inclusive). Otherwise, this market will resolve to \"No\".\n\nIf Macron departs from office before the expiry date, the market should resolve immediately.\n\nThe primary resolution source for this market will be information from the government of France, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    }
+   ]
+  },
+  {
+   "id": "16423",
+   "title": "UK election called by...?",
+   "markets": [
+    {
+     "id": "517548",
+     "question": "Will the next UK election be called by March 31?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"88690814996233770591898470716166328103466067940966473105605164201940329453282\", \"8742751018229234832921857767309518554098936800170398659707180534144915847218\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2025-04-01T03:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the date of the next UK general election is declared by March 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor this market to resolve to \"Yes\" it is only necessary that the election date be declared, not that the election actually occur within the market timeframe.\n\nThe primary resolution source for this market will be official information from the government of the United Kingdom, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "517549",
+     "question": "Will the next UK election be called by June 30?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"71814393255767059896885192320205110950970857723857002926607409598043220968518\", \"12829516190095699015724020226971790365553069623531701813243912652159051546595\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2025-07-01T03:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the date of the next UK general election is declared by June 30, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor this market to resolve to \"Yes\" it is only necessary that the election date be declared, not that the election actually occur within the market timeframe.\n\nThe primary resolution source for this market will be official information from the government of the United Kingdom, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "517550",
+     "question": "Will the next UK election be called by December 31?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"103987163544260987991532262433517870096186052165281012310649437931429785893640\", \"95240063980635384389711700976920130330286151970005645915312362757635455311419\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2026-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the date of the next UK general election is declared by  December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor this market to resolve to \"Yes\" it is only necessary that the election date be declared, not that the election actually occur within the market timeframe.\n\nThe primary resolution source for this market will be official information from the government of the United Kingdom, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "2354064",
+     "question": "Will the next UK election be called by December 31, 2026?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"31627048520492227354616069874124458767757243686332730237616510640600462926383\", \"37064221817179838225957455025143891294172126736355626367799841115771049178138\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the date of the next UK general election is declared by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor this market to resolve to \"Yes\" it is only necessary that the election date be declared, not that the election actually occur within the market timeframe.\n\nThe primary resolution source for this market will be official information from the government of the United Kingdom, however a consensus of credible reporting will also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.018
+    }
+   ]
+  }
+ ]
+}

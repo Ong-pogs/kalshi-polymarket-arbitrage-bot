@@ -1,0 +1,857 @@
+{
+ "params": {
+  "contracts": 100,
+  "venues": "kalshi,polymarket",
+  "minEdge": 0,
+  "limit": 100
+ },
+ "rows": [
+  {
+   "clusterId": "cluster:857fe6ee:polymarket:gemini",
+   "question": "Presidential Election Winner 2028? - Jon Ossoff",
+   "similarity": 0.9615709229091535,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:561261",
+     "side": "yes",
+     "asOf": "2026-12-23T19:23:37.438Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.152,
+     "cost": 15.2,
+     "fee": 0.90228,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "110102705199530588976777616718115948005824665233400132417374621750887344831757",
+     "sizeAtPrice": 1448.105263,
+     "bestAsk": 0.152
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-PRES2028-OSSOFF",
+     "side": "no",
+     "asOf": "2026-12-23T19:24:03.300Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.78,
+     "cost": 78,
+     "fee": 1.21,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:PRES2028:GEMI-PRES2028-OSSOFF:no",
+     "sizeAtPrice": 854,
+     "bestAsk": 0.78
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": []
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 95.82228,
+   "payout": 100,
+   "netEdge": 4.177719999999994,
+   "roi": 0.04359862862791403,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:23:37.438Z",
+   "assessedAt": "2026-12-23T19:24:05.354Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 75,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini includes fallback resolution via FEC reporting if no candidate is inaugurated on January 20, 2029, and resolves to the last fair traded price if unresolved by November 7, 2029, whereas Polymarket contains no FEC fallback and solely specifies resolving based on who is inaugurated if the three media sources do not agree.",
+     "points": 15
+    },
+    {
+     "kind": "cancellation_handling",
+     "detail": "Gemini specifies that if unresolved by November 7, 2029, 'the contract will resolve to the last fair traded price as determined in the sole discretion of the Exchange', whereas Polymarket does not permit settlement at the last fair traded price.",
+     "points": 10
+    }
+   ],
+   "liquidityUsd": 795.93,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:816bdb5c:polymarket:gemini",
+   "question": "Who will be the Republican VP nominee in 2028? - Glenn Youngkin",
+   "similarity": 0.9265104431543052,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:1981995",
+     "side": "yes",
+     "asOf": "2026-12-23T19:28:09.887Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.019,
+     "cost": 1.9,
+     "fee": 0.13048,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "58408777566832862503274470085937861638745066975554800865149374029045741460174",
+     "sizeAtPrice": 994,
+     "bestAsk": 0.019
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-GOPVP28-YOUNGKIN",
+     "side": "no",
+     "asOf": "2026-12-23T19:28:12.281Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.94,
+     "cost": 94,
+     "fee": 0.4,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:GOPVP28:GEMI-GOPVP28-YOUNGKIN:no",
+     "sizeAtPrice": 475,
+     "bestAsk": 0.94
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": [
+     "entity_mismatch"
+    ]
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 96.94048000000001,
+   "payout": 100,
+   "netEdge": 3.059519999999992,
+   "roi": 0.031560809271833516,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:28:09.887Z",
+   "assessedAt": "2026-12-23T19:28:12.400Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 75,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "successor_handling",
+     "detail": "Polymarket specifies that it resolves 'according to the first individual to be formally nominated... who accepts the nomination' and 'Any replacement of the nominee before election day will not change the resolution', whereas Gemini resolves to Yes 'If Glenn Youngkin accepts the nomination for the Vice Presidency for the Republican party in 2028' without specifying that only the first nominee qualifies if a replacement occurs.",
+     "points": 10
+    },
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini specifies 'Outcome verified from Republican Party' with external terms and conditions, whereas Polymarket specifies 'a consensus of official GOP sources, including https://www.gop.com'.",
+     "points": 15
+    }
+   ],
+   "liquidityUsd": 455.53,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:5c588d90:gemini:polymarket",
+   "question": "2028 Democratic Nominee for President? - Pete Buttigieg",
+   "similarity": 0.9590023383962822,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-DEMNOM2028-DEMNOM28BUTTIG",
+     "side": "yes",
+     "asOf": "2026-12-23T19:25:39.076Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.06,
+     "cost": 6,
+     "fee": 0.4,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:DEMNOM2028:GEMI-DEMNOM2028-DEMNOM28BUTTIG:yes",
+     "sizeAtPrice": 162,
+     "bestAsk": 0.06
+    },
+    "buyNo": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:559654",
+     "side": "no",
+     "asOf": "2026-12-23T19:25:39.123Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.912,
+     "cost": 91.2,
+     "fee": 0.5618,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "18494065527924073750217237765784380365430319396356251245973222791140100738948",
+     "sizeAtPrice": 5053.563421,
+     "bestAsk": 0.912
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": [
+     "entity_mismatch"
+    ]
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 98.67180000000002,
+   "payout": 100,
+   "netEdge": 1.3281999999999812,
+   "roi": 0.013460786161800848,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:25:39.076Z",
+   "assessedAt": "2026-12-23T19:25:39.519Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 75,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini specifies resolution based on 'official Democratic Party convention records, public confirmations by the Democratic Party, or news sources reporting on either', whereas Polymarket relies strictly on 'a consensus of official Democratic Party sources'.",
+     "points": 15
+    },
+    {
+     "kind": "successor_handling",
+     "detail": "Gemini specifies that 'Any replacement of the Democratic nominee after acceptance will not affect the resolution of this market', whereas Polymarket specifies that 'Any replacement of the democratic nominee before election day will not change the resolution of the market'.",
+     "points": 10
+    }
+   ],
+   "liquidityUsd": 157.46,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:9a337531:kalshi:polymarket",
+   "question": "Will Recep Tayyip Erdo\u011fan be out as President of T\u00fcrkiye before Jan 1, 2028?",
+   "similarity": 0.7406530047932584,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "kalshi",
+     "canonicalMarketId": "kalshi:KXLEADERSANNOUNCEOUT-28JAN01-ERDO",
+     "side": "yes",
+     "asOf": "2026-12-23T19:28:06.950Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.0999,
+     "cost": 9.99,
+     "fee": 0.64,
+     "feeBasis": "general-nondirect",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "KXLEADERSANNOUNCEOUT-28JAN01-ERDO",
+     "sizeAtPrice": 1,
+     "bestAsk": 0.09
+    },
+    "buyNo": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:5212541",
+     "side": "no",
+     "asOf": "2026-12-23T19:27:41.150Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.87,
+     "cost": 87,
+     "fee": 0.7917,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "110982437960226174026934623983022540042746066549730715507462996979148944974107",
+     "sizeAtPrice": 928.26,
+     "bestAsk": 0.87
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": [
+     "entity_mismatch"
+    ]
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 98.9317,
+   "payout": 100,
+   "netEdge": 1.0682999999999936,
+   "roi": 0.010798358867784477,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:27:41.150Z",
+   "assessedAt": "2026-12-23T19:28:11.877Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 90,
+   "matchBand": "minor",
+   "matchDifferences": [
+    {
+     "kind": "cancellation_handling",
+     "detail": "Kalshi dictates that 'If <person> leaves <role> due to death (i.e. if <person> dies while holding <role>), all Contracts on <person> shall resolve to the last fair price as determined in the sole discretion of the Exchange', whereas Polymarket resolves to Yes if he 'ceases to be President... for any period of time' or is 'otherwise permanently prevented from fulfilling the duties'.",
+     "points": 10
+    }
+   ],
+   "liquidityUsd": 0.96,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:5f5948e1:polymarket:gemini",
+   "question": "Presidential Election Winner 2028? - Donald Trump",
+   "similarity": 0.9599636041043409,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:561243",
+     "side": "yes",
+     "asOf": "2026-12-23T19:25:19.974Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.012,
+     "cost": 1.2,
+     "fee": 0.083,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "11807691644868166983390207408868795383945915035851758101409310535538572683733",
+     "sizeAtPrice": 20043.066666,
+     "bestAsk": 0.012
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-PRES2028-TRUMP",
+     "side": "no",
+     "asOf": "2026-12-23T19:25:26.644Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.97,
+     "cost": 97,
+     "fee": 0.21,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:PRES2028:GEMI-PRES2028-TRUMP:no",
+     "sizeAtPrice": 1325,
+     "bestAsk": 0.97
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": []
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 99.003,
+   "payout": 100,
+   "netEdge": 0.9969999999999999,
+   "roi": 0.010070401907012918,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:25:19.974Z",
+   "assessedAt": "2026-12-23T19:25:27.537Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 75,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini includes fallback resolution via the FEC if no candidate is inaugurated by January 20, 2029, and potentially resolves to the last fair traded price after November 7, 2029, whereas Polymarket specifies no FEC fallback or exchange-discretion price settlement.",
+     "points": 15
+    },
+    {
+     "kind": "cancellation_handling",
+     "detail": "Gemini specifies that if no candidate is inaugurated and no winner reported by the FEC by November 7, 2029, 'the contract will resolve to the last fair traded price as determined in the sole discretion of the Exchange', whereas Polymarket contains no such settlement mechanism.",
+     "points": 10
+    }
+   ],
+   "liquidityUsd": 1301.15,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:150ee06d:polymarket:gemini",
+   "question": "Presidential Election Winner 2028? - Pete Buttigieg",
+   "similarity": 0.9583503610866104,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:561232",
+     "side": "yes",
+     "asOf": "2026-12-23T19:25:39.669Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.048,
+     "cost": 4.8,
+     "fee": 0.31988,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "35629456194498013232473191985311930903993567273832459837879398120893197410860",
+     "sizeAtPrice": 19712.853331,
+     "bestAsk": 0.048
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-PRES2028-BUTTIGIEG",
+     "side": "no",
+     "asOf": "2026-12-23T19:25:53.370Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.93,
+     "cost": 93,
+     "fee": 0.46,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:PRES2028:GEMI-PRES2028-BUTTIGIEG:no",
+     "sizeAtPrice": 200,
+     "bestAsk": 0.93
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": []
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 99.08988,
+   "payout": 100,
+   "netEdge": 0.9101200000000063,
+   "roi": 0.009184792634727242,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:25:39.669Z",
+   "assessedAt": "2026-12-23T19:25:54.152Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 65,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "deadline_handling",
+     "detail": "Gemini specifies fallback rules if no candidate is inaugurated on January 20, 2029 (relying on FEC reports until November 7, 2029, then resolving to the last fair traded price), whereas Polymarket has no contingency or fallback deadline beyond resolving based on who is inaugurated.",
+     "points": 20
+    },
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini includes the FEC as a fallback reporting authority if no candidate is inaugurated on January 20, 2029, whereas Polymarket only lists the Associated Press, Fox News, NBC, and the inauguration.",
+     "points": 15
+    }
+   ],
+   "liquidityUsd": 195.6,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:7e3b7833:polymarket:gemini",
+   "question": "Presidential Election Winner 2028? - Kamala Harris",
+   "similarity": 0.9697305745837238,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:561239",
+     "side": "yes",
+     "asOf": "2026-12-23T19:27:15.781Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.04100000000000001,
+     "cost": 4.1000000000000005,
+     "fee": 0.27524,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "70663352401606372246362604193214664065595751757222752105245221905399175050480",
+     "sizeAtPrice": 4728.94878,
+     "bestAsk": 0.041
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-PRES2028-HARRIS",
+     "side": "no",
+     "asOf": "2026-12-23T19:27:19.683Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.94,
+     "cost": 94,
+     "fee": 0.4,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:PRES2028:GEMI-PRES2028-HARRIS:no",
+     "sizeAtPrice": 2167,
+     "bestAsk": 0.94
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": []
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 99.28524000000002,
+   "payout": 100,
+   "netEdge": 0.7147599999999841,
+   "roi": 0.007199055972468656,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:27:15.781Z",
+   "assessedAt": "2026-12-23T19:27:19.815Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 75,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini specifies a fallback to FEC reports if no candidate is inaugurated on January 20, 2029, and subsequently the last fair traded price if unresolved by November 7, 2029 ('If no candidate is inaugurated on January 20, 2029, this market will resolve to YES if Kamala Harris is reported by the FEC to be the winner... until November 7, 2029, at which point the contract will resolve to the last fair traded price'), whereas Polymarket has no FEC fallback and solely resolves 'based on who is inaugurated'.",
+     "points": 15
+    },
+    {
+     "kind": "cancellation_handling",
+     "detail": "Gemini provides that if uncalled and uninaugurated by November 7, 2029, 'the contract will resolve to the last fair traded price as determined in the sole discretion of the Exchange', whereas Polymarket contains no provision for settlement at market price or cancellation under that circumstance.",
+     "points": 10
+    }
+   ],
+   "liquidityUsd": 2125.83,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:3fd01e5f:polymarket:gemini",
+   "question": "Who will be the Republican VP nominee in 2028? - Erika Kirk",
+   "similarity": 0.8711705189809137,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:1982019",
+     "side": "yes",
+     "asOf": "2026-12-23T19:28:09.891Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.015933,
+     "cost": 1.5933,
+     "fee": 0.10976000000000001,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "98219422154054018359422261773583467113571828459157836663064179276702211650295",
+     "sizeAtPrice": 6.7,
+     "bestAsk": 0.015
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-GOPVP28-KIRK",
+     "side": "no",
+     "asOf": "2026-12-23T19:28:20.254Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.97,
+     "cost": 97,
+     "fee": 0.21,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:GOPVP28:GEMI-GOPVP28-KIRK:no",
+     "sizeAtPrice": 2310,
+     "bestAsk": 0.97
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": [
+     "entity_mismatch"
+    ]
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 99.42305999999999,
+   "payout": 100,
+   "netEdge": 0.5769400000000076,
+   "roi": 0.005802879130857646,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:28:09.891Z",
+   "assessedAt": "2026-12-23T19:28:20.295Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 70,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "successor_handling",
+     "detail": "Polymarket resolves to the 'first individual to be formally nominated by the Republican Party for Vice President of the United States in the 2028 presidential election cycle who accepts the nomination' and states 'Any replacement of the nominee before election day will not change the resolution', whereas Gemini specifies 'If Erika Kirk accepts the nomination for the Vice Presidency for the Republican party in 2028, then the market resolves to Yes' without restricting resolution solely to the first person who accepts if a replacement occurs.",
+     "points": 10
+    },
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini specifies 'Outcome verified from Republican Party' with an external terms link, whereas Polymarket specifies 'a consensus of official GOP sources, including https://www.gop.com'.",
+     "points": 15
+    },
+    {
+     "kind": "confidence",
+     "detail": "judge confidence: medium",
+     "points": 5
+    }
+   ],
+   "liquidityUsd": 6.6,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:271c546d:polymarket:gemini",
+   "question": "Who will be the Democratic VP nominee in 2028? - John Fetterman",
+   "similarity": 0.92635290709873,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "polymarket",
+     "canonicalMarketId": "polymarket:1981588",
+     "side": "yes",
+     "asOf": "2026-12-23T19:28:01.402Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.001,
+     "cost": 0.1,
+     "fee": 0.007,
+     "feeBasis": "unknown-category-conservative",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "31520061328128178878791788799788030336830111104422254699984495272889582829252",
+     "sizeAtPrice": 709.89,
+     "bestAsk": 0.001
+    },
+    "buyNo": {
+     "venue": "gemini",
+     "canonicalMarketId": "gemini:gemi-GEMI-DEMVP28-FETTERMAN",
+     "side": "no",
+     "asOf": "2026-12-23T19:28:03.020Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.99,
+     "cost": 99,
+     "fee": 0.07,
+     "feeBasis": "taker",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "GEMI:DEMVP28:GEMI-DEMVP28-FETTERMAN:no",
+     "sizeAtPrice": 15000,
+     "bestAsk": 0.99
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": [
+     "entity_mismatch"
+    ]
+   },
+   "settlementFee": 0,
+   "networkFee": 0.51,
+   "totalCost": 99.687,
+   "payout": 100,
+   "netEdge": 0.3130000000000024,
+   "roi": 0.003139827660577632,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:28:01.402Z",
+   "assessedAt": "2026-12-23T19:28:03.431Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 70,
+   "matchBand": "material",
+   "matchDifferences": [
+    {
+     "kind": "successor_handling",
+     "detail": "Polymarket explicitly specifies that resolution is based on 'the first individual to be formally nominated... who accepts the nomination' and 'Any replacement of the nominee before election day will not change the resolution', whereas Gemini only states 'If John Fetterman accepts the nomination for the Vice Presidency for the Democratic party in 2028, then the market resolves to Yes' with no specification prioritizing the first nominee if replaced.",
+     "points": 10
+    },
+    {
+     "kind": "resolution_authority",
+     "detail": "Gemini verifies the outcome from 'Democratic Party' without specifying precise sources, whereas Polymarket specifies 'a consensus of official Democratic Party sources, including https://democrats.org/'.",
+     "points": 15
+    },
+    {
+     "kind": "confidence",
+     "detail": "judge confidence: medium",
+     "points": 5
+    }
+   ],
+   "liquidityUsd": 703.5,
+   "listed": false,
+   "listMark": "scored"
+  },
+  {
+   "clusterId": "cluster:441cede4:kalshi:predictfun",
+   "question": "Will Republican win the Presidency in 2028?",
+   "similarity": 0.8168925779869671,
+   "contracts": 100,
+   "legs": {
+    "buyYes": {
+     "venue": "kalshi",
+     "canonicalMarketId": "kalshi:KXPRESPARTY-2028-R",
+     "side": "yes",
+     "asOf": "2026-12-23T19:25:43.208Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.3,
+     "cost": 30,
+     "fee": 1.47,
+     "feeBasis": "general-nondirect",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "KXPRESPARTY-2028-R",
+     "sizeAtPrice": 9322.8,
+     "bestAsk": 0.3
+    },
+    "buyNo": {
+     "venue": "predictfun",
+     "canonicalMarketId": "predictfun:4312954",
+     "side": "no",
+     "asOf": "2026-12-23T19:25:35.878Z",
+     "bookSource": "predictefy-live",
+     "live": true,
+     "executable": true,
+     "reasons": [],
+     "vwap": 0.675,
+     "cost": 67.5,
+     "fee": 0.6499999999999999,
+     "feeBasis": "exact",
+     "filled": 100,
+     "fullyFilled": true,
+     "outcomeId": "predictfun:4312954:2",
+     "sizeAtPrice": 100,
+     "bestAsk": 0.675
+    }
+   },
+   "resolution": {
+    "compatible": true,
+    "reason": "",
+    "auditReasons": []
+   },
+   "settlementFee": 0,
+   "networkFee": 0.08,
+   "totalCost": 99.7,
+   "payout": 100,
+   "netEdge": 0.29999999999999716,
+   "roi": 0.003009027081243703,
+   "executable": false,
+   "reasons": [
+    "resolution_equivalence_unverified"
+   ],
+   "label": "indicative price discrepancy",
+   "asOf": "2026-12-23T19:25:35.878Z",
+   "assessedAt": "2026-12-23T19:25:44.547Z",
+   "resolutionEquivalence": "unverified",
+   "matchScore": 85,
+   "matchBand": "minor",
+   "matchDifferences": [
+    {
+     "kind": "resolution_authority",
+     "detail": "Kalshi resolves primarily via the 'Office of the President of the United States' or on an accelerated basis when 'at least four (4) of the eight (8) Designated Media Sources have declared a winning candidate... and none... have issued a contradictory declaration', whereas Predict.fun resolves 'once all three sources [Associated Press, Fox News, and NBC] call the race for the same party' or defaults to who is inaugurated.",
+     "points": 15
+    }
+   ],
+   "liquidityUsd": 97.5,
+   "listed": false,
+   "listMark": "scored"
+  }
+ ],
+ "meta": {
+  "live": true,
+  "contracts": 100,
+  "provenance": {
+   "source": "predictefy-live"
+  },
+  "asOf": "2026-12-23T19:28:56.460Z",
+  "seq": 738473,
+  "source": "published",
+  "surfaceAgeMs": 14816
+ },
+ "page": {
+  "limit": 100,
+  "offset": 0,
+  "total": 10,
+  "hasMore": false
+ }
+}

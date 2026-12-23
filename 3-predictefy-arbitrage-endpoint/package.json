@@ -1,0 +1,17 @@
+{
+  "name": "arb-pro",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "scan": "node bot.js scan",
+    "watch": "node bot.js watch",
+    "demo": "node bot.js demo",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@predictefy/sdk": "1.0.0-beta.20"
+  }
+}

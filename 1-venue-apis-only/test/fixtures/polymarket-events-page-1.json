@@ -1,0 +1,217 @@
+{
+ "events": [
+  {
+   "id": null,
+   "title": null,
+   "markets": [
+    {
+     "id": "679028",
+     "question": "Will François Hollande win the 2027 French presidential election?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"35420390481420086914303850503269939905315993511859334440549793606783994509563\", \"45261427927597753948969942484970824173439588002616542194846930375736155382059\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-04-19T03:59:00Z",
+     "description": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.036
+    },
+    {
+     "id": "679029",
+     "question": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"97531408855841405410232789703119036119573635076996943730887685044477538494161\", \"91614037901759358822201019738747890245698909012092657780820261729371244775376\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-04-19T03:59:00Z",
+     "description": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.026
+    },
+    {
+     "id": "679051",
+     "question": "Will Sarah Knafo win the 2027 French presidential election?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"66728948856278657077046599284055693271321320423192674643305547174515874533859\", \"111794412652144167704069308280072217197603934608880258759356283739972969531609\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-04-19T03:59:00Z",
+     "description": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.002
+    },
+    {
+     "id": "679054",
+     "question": "Will Sébastien Lecornu win the 2027 French presidential election?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"56479574037559870494474863426788778064776404338812899351171813846265674472432\", \"114078523914850876343870259417709153700633564598545342438356128845010831415698\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-04-19T03:59:00Z",
+     "description": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "679060",
+     "question": "Will Christine Lagarde win the 2027 French presidential election?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"99240068351455574729467629800805892674088563638353047506523604209057843144195\", \"58754901030958194596958074489255728955620849812430285036092529343781637878128\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-04-19T03:59:00Z",
+     "description": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.005
+    },
+    {
+     "id": "679064",
+     "question": "Will Teddy Riner win the 2027 French presidential election?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"5484359180643998833429212063323989217966527556579338887565291075146224382196\", \"38487328584338975336631272662082357710888040951341541748452771296940469992311\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-04-19T03:59:00Z",
+     "description": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.002
+    }
+   ]
+  },
+  {
+   "id": "16183",
+   "title": "Kraken IPO by ___ ?",
+   "markets": [
+    {
+     "id": "516950",
+     "question": "Kraken IPO in 2025?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"106229668102716149832209250222340847662201251266419359322746795373714233470739\", \"33007765079325382103458898680383691503895532108499178620460955049586020382226\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2025-12-31T12:00:00Z",
+     "description": "This market will resolve to \"Yes\" if Kraken (US-based cryptocurrency exchange) completes an Initial Public Offering (IPO) by December 31, 2025, 11:59 PM ET, as confirmed by official company announcements or credible news sources. The IPO refers to the first sale of stock by Kraken to the public on any recognized stock exchange.\n\nIf Kraken merges with another entity, is acquired, or ceases to exist before the market resolves, the market will also resolve to \"No\".\n\nThis market will resolve early if Kraken completes an IPO by December 31, 2025, 11:59 PM ET.\n\nThe resolution source for this market is a consensus of credible reporting.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.002
+    },
+    {
+     "id": "678876",
+     "question": "Kraken IPO by March 31, 2026?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"33799186820745984796925628555218896548353763534512103584425851114581900224385\", \"103693433518125527001416636574099415821922498558487623412396163292963814003978\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": true,
+     "enableOrderBook": true,
+     "endDate": "2026-04-01T04:00:00Z",
+     "description": "This market will resolve to \"Yes\" if Kraken completes an Initial Public Offering (IPO) by the listed date ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to \"No.\"\n\nThe IPO refers to the first sale of stock by the listed company to the public on any recognized stock exchange.\n\nIf Kraken is acquired by another company that is already public, this market will immediately resolve to \"No.\"\n\nThe resolution source for this market is a consensus of credible reporting.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.001
+    },
+    {
+     "id": "3886788",
+     "question": "Kraken IPO by December 31, 2027?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"60254242186181201116068695532944273957016007314867422632945541198596993319740\", \"77177480757748622879722286105150232441086434012708375359804859781251163696964\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2028-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if Kraken shares are listed on a public securities exchange and open for trading by 11:59 PM ET on the listed date. Otherwise, this market will resolve to \"No\".\n\nTo qualify, the IPO must result in the company's shares being listed on a public securities exchange and open for trading. Filing an S-1 or announcing IPO intentions alone does not qualify.\n\nIf Kraken is acquired by another company that is already public, this market will immediately resolve to \"No\".\n\nThe primary resolution source for this market is official filings and announcements from Kraken and the relevant securities exchange on which the shares are listed, including SEC filings (e.g., Form S-1, Form 8-A), exchange listing confirmations, and official press releases from Kraken; however a consensus of credible reporting may also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.53
+    },
+    {
+     "id": "3886789",
+     "question": "Kraken IPO by June 30, 2027?",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "clobTokenIds": "[\"99253304599951701801764273015201484991796200069427221361914092452921572867497\", \"7127391717356844418351322120166240591225990691848308827043119339251960725455\"]",
+     "positionIds": null,
+     "active": true,
+     "closed": false,
+     "enableOrderBook": true,
+     "endDate": "2027-07-01T03:59:00Z",
+     "description": "This market will resolve to \"Yes\" if Kraken shares are listed on a public securities exchange and open for trading by 11:59 PM ET on the listed date. Otherwise, this market will resolve to \"No\".\n\nTo qualify, the IPO must result in the company's shares being listed on a public securities exchange and open for trading. Filing an S-1 or announcing IPO intentions alone does not qualify.\n\nIf Kraken is acquired by another company that is already public, this market will immediately resolve to \"No\".\n\nThe primary resolution source for this market is official filings and announcements from Kraken and the relevant securities exchange on which the shares are listed, including SEC filings (e.g., Form S-1, Form 8-A), exchange listing confirmations, and official press releases from Kraken; however a consensus of credible reporting may also be used.",
+     "feesEnabled": true,
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     },
+     "bestAsk": 0.267
+    }
+   ]
+  }
+ ],
+ "next_cursor": "saved-page-2"
+}

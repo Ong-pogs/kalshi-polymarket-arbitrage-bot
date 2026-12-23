@@ -1,0 +1,78 @@
+{
+ "KXFRENCHPRES-27-FHOL": null,
+ "KXFRENCHPRES-27-FHOL-NO": null,
+ "35420390481420086914303850503269939905315993511859334440549793606783994509563": null,
+ "45261427927597753948969942484970824173439588002616542194846930375736155382059": null,
+ "KXFRENCHPRES-27-RGLU": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "KXFRENCHPRES-27-RGLU-NO": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "97531408855841405410232789703119036119573635076996943730887685044477538494161": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "91614037901759358822201019738747890245698909012092657780820261729371244775376": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "KXFRENCHPRES-27-SKNA": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "KXFRENCHPRES-27-SKNA-NO": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "66728948856278657077046599284055693271321320423192674643305547174515874533859": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "111794412652144167704069308280072217197603934608880258759356283739972969531609": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "KXFRENCHPRES-27-SLEC": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "KXFRENCHPRES-27-SLEC-NO": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "56479574037559870494474863426788778064776404338812899351171813846265674472432": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ },
+ "114078523914850876343870259417709153700633564598545342438356128845010831415698": {
+  "mechanism": "ws-lossless",
+  "tapeSince": "2026-10-01T23:13:32.574Z",
+  "gaps24h": 0,
+  "lastGapAt": null
+ }
+}

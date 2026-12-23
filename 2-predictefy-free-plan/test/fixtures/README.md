@@ -1,0 +1,1 @@
+Example responses in the shape of the SDK 1.0.0-beta.20 types. The markets, order book prices and fee inputs are real public Kalshi and Polymarket values read 2026-12-23T13:48:56Z. The group IDs, similarity scores, verdicts, coverage and order replies are examples made for tests and are not Predictefy results.

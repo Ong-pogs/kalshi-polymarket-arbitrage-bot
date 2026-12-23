@@ -1,0 +1,36 @@
+﻿Kalshi open markets 146191
+Polymarket open markets 52536
+Exact pairs 180
+Additional fuzzy candidates 3149
+Saved data UTC - Kalshi 2026-12-23T14:17:00.817Z Polymarket 2026-12-23T14:16:41.892Z
+Title review only. Check dates, outcomes and rules. No book checks.
+1. Similarity 100.0% Kalshi KXOYOGOV-27FEB06-AYUS Polymarket 3767922
+K Will Akim Adebola Yusuf win the 2027 Oyo State gubernatorial election?
+P Will Yusuf Akim Adebola win the 2027 Oyo State gubernatorial election?
+2. Similarity 100.0% Kalshi KXDFBPOKAL-27-BMU Polymarket 3957646
+K Will Bayern Munich win the 2026-27 DFB Pokal?
+P Will Bayern Munich win the 2026-27 DFB-Pokal?
+3. Similarity 100.0% Kalshi KXKXMOVIEDELAYBATMANPT2-28FEB18 Polymarket 3047849
+K Will The Batman Part II be delayed?
+P Will The Batman: Part II be delayed?
+4. Similarity 96.8% Kalshi KXSTEAMAWARDS-TIMJN27-PST Polymarket 7745801
+K Will Probably Stolen - Cyberpunk Shopkeeper Sim win the This Is My Job Now Award at the 2026 Steam Awards?
+P Will "Probably Stolen - Cyberpunk Shopkeeper Sim" win This Is My Job Now at the 2026 Steam Awards?
+5. Similarity 96.6% Kalshi KXSTEAMAWARDS-OVS27-ACB Polymarket 7890171
+K Will Assassin's Creed Black Flag Resynced win the Outstanding Visual Style Award at the 2026 Steam Awards?
+P Will "Assassin's Creed Black Flag Resynced" win Outstanding Visual Style at the 2026 Steam Awards?
+6. Similarity 96.6% Kalshi KXSTEAMAWARDS-BWF27-LEG Polymarket 7890170
+K Will LEGO® Batman™: Legacy of the Dark Knight win the Better With Friends Award at the 2026 Steam Awards?
+P Will "LEGO Batman: Legacy of the Dark Knight" win Better With Friends at the 2026 Steam Awards?
+7. Similarity 96.6% Kalshi KXSTEAMAWARDS-JFMM27-DS2 Polymarket 7890154
+K Will DEATH STRANDING 2: ON THE BEACH win the Just Five More Minutes Award at the 2026 Steam Awards?
+P Will "Death Stranding 2: On the Beach" win Just Five More Minutes at the 2026 Steam Awards?
+8. Similarity 96.6% Kalshi KXSTEAMAWARDS-TIMJN27-TCG Polymarket 7745804
+K Will TCG Card Shop Simulator win the This Is My Job Now Award at the 2026 Steam Awards?
+P Will "TCG Card Shop Simulator" win This Is My Job Now at the 2026 Steam Awards?
+9. Similarity 96.6% Kalshi KXSTEAMAWARDS-TIMJN27-QUA Polymarket 7890166
+K Will Quarantine Zone: The Last Check win the This Is My Job Now Award at the 2026 Steam Awards?
+P Will "Quarantine Zone: The Last Check" win This Is My Job Now at the 2026 Steam Awards?
+10. Similarity 96.6% Kalshi KXSTEAMAWARDS-VRGOTY27-H3VR Polymarket 7745742
+K Will Hot Dogs, Horseshoes & Hand Grenades win the VR Game of the Year Award at the 2026 Steam Awards?
+P Will "Hot Dogs, Horseshoes & Hand Grenades" win VR Game of the Year at the 2026 Steam Awards?

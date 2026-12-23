@@ -1,0 +1,6 @@
+{
+ "status": 409,
+ "code": "PAPER_NO_LIVE_BOOK",
+ "message": "No live book for this outcome",
+ "retryable": false
+}

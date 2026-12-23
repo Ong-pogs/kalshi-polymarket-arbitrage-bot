@@ -1,0 +1,225 @@
+{
+ "data": [
+  {
+   "clusterId": "cluster:example1",
+   "canonicalTitle": "Will François Hollande win the 2027 French presidential election?",
+   "category": null,
+   "similarity": 0.97,
+   "venues": [
+    "kalshi",
+    "polymarket"
+   ],
+   "markets": [
+    {
+     "marketId": "KXFRENCHPRES-27-FHOL",
+     "title": "Will François Hollande win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "kalshi",
+     "resolutionDate": "2028-05-30T14:00:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "KXFRENCHPRES-27-FHOL",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.03
+      },
+      {
+       "outcomeId": "KXFRENCHPRES-27-FHOL-NO",
+       "label": "No",
+       "side": "no",
+       "price": 0.98
+      }
+     ]
+    },
+    {
+     "marketId": "679028",
+     "title": "Will François Hollande win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "polymarket",
+     "resolutionDate": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "35420390481420086914303850503269939905315993511859334440549793606783994509563",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.036
+      },
+      {
+       "outcomeId": "45261427927597753948969942484970824173439588002616542194846930375736155382059",
+       "label": "No",
+       "side": "no",
+       "price": 0.967
+      }
+     ]
+    }
+   ],
+   "rawMatches": [
+    {
+     "marketAId": "kalshi:KXFRENCHPRES-27-FHOL",
+     "marketBId": "polymarket:679028",
+     "relation": "identity",
+     "similarity": 0.97,
+     "asOf": "2026-12-23T13:48:56Z",
+     "matchQuality": {
+      "verdict": "judged_equivalent",
+      "judgedAt": "2026-12-23T13:48:56Z",
+      "confidence": "high",
+      "differenceKinds": [],
+      "vetoes": []
+     }
+    }
+   ],
+   "rawMatchesTruncated": false
+  },
+  {
+   "clusterId": "cluster:example2",
+   "canonicalTitle": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+   "category": null,
+   "similarity": 0.97,
+   "venues": [
+    "kalshi",
+    "polymarket"
+   ],
+   "markets": [
+    {
+     "marketId": "KXFRENCHPRES-27-RGLU",
+     "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "kalshi",
+     "resolutionDate": "2028-05-30T14:00:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "KXFRENCHPRES-27-RGLU",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.03
+      },
+      {
+       "outcomeId": "KXFRENCHPRES-27-RGLU-NO",
+       "label": "No",
+       "side": "no",
+       "price": 0.98
+      }
+     ]
+    },
+    {
+     "marketId": "679029",
+     "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "polymarket",
+     "resolutionDate": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "97531408855841405410232789703119036119573635076996943730887685044477538494161",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.026
+      },
+      {
+       "outcomeId": "91614037901759358822201019738747890245698909012092657780820261729371244775376",
+       "label": "No",
+       "side": "no",
+       "price": 0.975
+      }
+     ]
+    }
+   ],
+   "rawMatches": [
+    {
+     "marketAId": "kalshi:KXFRENCHPRES-27-RGLU",
+     "marketBId": "polymarket:679029",
+     "relation": "identity",
+     "similarity": 0.97,
+     "asOf": "2026-12-23T13:48:56Z",
+     "matchQuality": {
+      "verdict": "judged_equivalent",
+      "judgedAt": "2026-12-23T13:48:56Z",
+      "confidence": "high",
+      "differenceKinds": [],
+      "vetoes": []
+     }
+    }
+   ],
+   "rawMatchesTruncated": false
+  },
+  {
+   "clusterId": "cluster:example3",
+   "canonicalTitle": "Will Sarah Knafo win the 2027 French presidential election?",
+   "category": null,
+   "similarity": 0.97,
+   "venues": [
+    "kalshi",
+    "polymarket"
+   ],
+   "markets": [
+    {
+     "marketId": "KXFRENCHPRES-27-SKNA",
+     "title": "Will Sarah Knafo win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "kalshi",
+     "resolutionDate": "2028-05-30T14:00:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "KXFRENCHPRES-27-SKNA",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.003
+      },
+      {
+       "outcomeId": "KXFRENCHPRES-27-SKNA-NO",
+       "label": "No",
+       "side": "no",
+       "price": 0.998
+      }
+     ]
+    },
+    {
+     "marketId": "679051",
+     "title": "Will Sarah Knafo win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "polymarket",
+     "resolutionDate": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "66728948856278657077046599284055693271321320423192674643305547174515874533859",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.002
+      },
+      {
+       "outcomeId": "111794412652144167704069308280072217197603934608880258759356283739972969531609",
+       "label": "No",
+       "side": "no",
+       "price": 0.999
+      }
+     ]
+    }
+   ],
+   "rawMatches": [
+    {
+     "marketAId": "kalshi:KXFRENCHPRES-27-SKNA",
+     "marketBId": "polymarket:679051",
+     "relation": "identity",
+     "similarity": 0.97,
+     "asOf": "2026-12-23T13:48:56Z",
+     "matchQuality": {
+      "verdict": "judged_not_equivalent",
+      "judgedAt": "2026-12-23T13:48:56Z",
+      "confidence": "high",
+      "differenceKinds": [
+       "deadline_handling"
+      ],
+      "vetoes": []
+     }
+    }
+   ],
+   "rawMatchesTruncated": false
+  }
+ ],
+ "page": {
+  "hasMore": true,
+  "limit": 500,
+  "offset": 0,
+  "total": 5
+ }
+}

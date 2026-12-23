@@ -1,0 +1,124 @@
+{
+ "data": [
+  {
+   "clusterId": "cluster:example4",
+   "canonicalTitle": "Will Sébastien Lecornu win the 2027 French presidential election?",
+   "category": null,
+   "similarity": 0.97,
+   "venues": [
+    "kalshi",
+    "polymarket"
+   ],
+   "markets": [
+    {
+     "marketId": "KXFRENCHPRES-27-SLEC",
+     "title": "Will Sébastien Lecornu win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "kalshi",
+     "resolutionDate": "2028-05-30T14:00:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "KXFRENCHPRES-27-SLEC",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.003
+      },
+      {
+       "outcomeId": "KXFRENCHPRES-27-SLEC-NO",
+       "label": "No",
+       "side": "no",
+       "price": 0.998
+      }
+     ]
+    },
+    {
+     "marketId": "679054",
+     "title": "Will Sébastien Lecornu win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "polymarket",
+     "resolutionDate": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "56479574037559870494474863426788778064776404338812899351171813846265674472432",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.001
+      },
+      {
+       "outcomeId": "114078523914850876343870259417709153700633564598545342438356128845010831415698",
+       "label": "No",
+       "side": "no",
+       "price": null
+      }
+     ]
+    }
+   ],
+   "rawMatches": [
+    {
+     "marketAId": "kalshi:KXFRENCHPRES-27-SLEC",
+     "marketBId": "polymarket:679054",
+     "relation": "identity",
+     "similarity": 0.97,
+     "asOf": "2026-12-23T13:48:56Z",
+     "matchQuality": {
+      "verdict": "not_judged",
+      "judgedAt": null,
+      "confidence": null,
+      "differenceKinds": [],
+      "vetoes": []
+     }
+    }
+   ],
+   "rawMatchesTruncated": false
+  },
+  {
+   "clusterId": "cluster:example5",
+   "canonicalTitle": "Example group without Polymarket",
+   "category": null,
+   "similarity": 0.95,
+   "venues": [
+    "kalshi",
+    "limitless"
+   ],
+   "markets": [
+    {
+     "marketId": "EXAMPLE-K",
+     "title": "Will François Hollande win the 2027 French presidential election?",
+     "status": "open",
+     "sourceExchange": "kalshi",
+     "resolutionDate": "2028-05-30T14:00:00Z",
+     "outcomes": [
+      {
+       "outcomeId": "KXFRENCHPRES-27-FHOL",
+       "label": "Yes",
+       "side": "yes",
+       "price": 0.03
+      },
+      {
+       "outcomeId": "KXFRENCHPRES-27-FHOL-NO",
+       "label": "No",
+       "side": "no",
+       "price": 0.98
+      }
+     ]
+    },
+    {
+     "marketId": "example-l",
+     "title": "Example",
+     "status": "open",
+     "sourceExchange": "limitless",
+     "resolutionDate": null,
+     "outcomes": []
+    }
+   ],
+   "rawMatches": [],
+   "rawMatchesTruncated": false
+  }
+ ],
+ "page": {
+  "hasMore": false,
+  "limit": 500,
+  "offset": 500,
+  "total": 5
+ }
+}

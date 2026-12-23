@@ -1,0 +1,10 @@
+{
+ "id": "test-example-1",
+ "status": "open",
+ "filledSize": 0,
+ "avgFillPrice": null,
+ "feesPaid": 0,
+ "price": 0.24,
+ "size": 1,
+ "reason": null
+}

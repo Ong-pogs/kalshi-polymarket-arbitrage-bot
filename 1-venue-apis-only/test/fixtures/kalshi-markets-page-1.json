@@ -1,0 +1,103 @@
+{
+ "markets": [
+  {
+   "ticker": "KXFRENCHPRES-27-TRIN",
+   "event_ticker": "KXFRENCHPRES-27",
+   "title": "Will Teddy Riner win the 2027 French presidential election?",
+   "yes_sub_title": "Teddy Riner",
+   "status": "active",
+   "yes_ask_dollars": "0.0100",
+   "no_ask_dollars": "1.0000",
+   "yes_bid_dollars": "0.0000",
+   "no_bid_dollars": "0.9900",
+   "yes_ask_size_fp": "108798.78",
+   "close_time": "2028-05-30T14:00:00Z",
+   "rules_primary": "If Teddy Riner wins the next French presidential election, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFRENCHPRES-27-RGLU",
+   "event_ticker": "KXFRENCHPRES-27",
+   "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+   "yes_sub_title": "Raphaël Glucksmann",
+   "status": "active",
+   "yes_ask_dollars": "0.0300",
+   "no_ask_dollars": "0.9800",
+   "yes_bid_dollars": "0.0200",
+   "no_bid_dollars": "0.9700",
+   "yes_ask_size_fp": "21013.58",
+   "close_time": "2028-05-30T14:00:00Z",
+   "rules_primary": "If Raphaël Glucksmann wins the next French presidential election, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFRENCHPRES-27-CLAG",
+   "event_ticker": "KXFRENCHPRES-27",
+   "title": "Will Christine Lagarde win the 2027 French presidential election?",
+   "yes_sub_title": "Christine Lagarde",
+   "status": "active",
+   "yes_ask_dollars": "0.0100",
+   "no_ask_dollars": "1.0000",
+   "yes_bid_dollars": "0.0000",
+   "no_bid_dollars": "0.9900",
+   "yes_ask_size_fp": "8457.71",
+   "close_time": "2028-05-30T14:00:00Z",
+   "rules_primary": "If Christine Lagarde wins the next French presidential election, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFRENCHPRES-27-FHOL",
+   "event_ticker": "KXFRENCHPRES-27",
+   "title": "Will François Hollande win the 2027 French presidential election?",
+   "yes_sub_title": "François Hollande",
+   "status": "active",
+   "yes_ask_dollars": "0.0300",
+   "no_ask_dollars": "0.9800",
+   "yes_bid_dollars": "0.0200",
+   "no_bid_dollars": "0.9700",
+   "yes_ask_size_fp": "8506.38",
+   "close_time": "2028-05-30T14:00:00Z",
+   "rules_primary": "If François Hollande wins the next French presidential election, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFRENCHPRES-27-SKNA",
+   "event_ticker": "KXFRENCHPRES-27",
+   "title": "Will Sarah Knafo win the 2027 French presidential election?",
+   "yes_sub_title": "Sarah Knafo",
+   "status": "active",
+   "yes_ask_dollars": "0.0030",
+   "no_ask_dollars": "0.9980",
+   "yes_bid_dollars": "0.0020",
+   "no_bid_dollars": "0.9970",
+   "yes_ask_size_fp": "140285.87",
+   "close_time": "2028-05-30T14:00:00Z",
+   "rules_primary": "If Sarah Knafo wins the next French presidential election, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFRENCHPRES-27-SLEC",
+   "event_ticker": "KXFRENCHPRES-27",
+   "title": "Will Sébastien Lecornu win the 2027 French presidential election?",
+   "yes_sub_title": "Sébastien Lecornu",
+   "status": "active",
+   "yes_ask_dollars": "0.0030",
+   "no_ask_dollars": "0.9980",
+   "yes_bid_dollars": "0.0020",
+   "no_bid_dollars": "0.9970",
+   "yes_ask_size_fp": "85394.84",
+   "close_time": "2028-05-30T14:00:00Z",
+   "rules_primary": "If Sébastien Lecornu wins the next French presidential election, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXEREDIVISIE-27-ZWO",
+   "event_ticker": "KXEREDIVISIE-27",
+   "title": "Will Zwolle win the 2026-27 Eredivisie?",
+   "yes_sub_title": "Zwolle",
+   "status": "active",
+   "yes_ask_dollars": "0.0100",
+   "no_ask_dollars": "1.0000",
+   "yes_bid_dollars": "0.0000",
+   "no_bid_dollars": "0.9900",
+   "yes_ask_size_fp": "85.74",
+   "close_time": "2027-06-07T02:00:00Z",
+   "rules_primary": "If Zwolle is the 2026-27 Eredivisie champion, then the market resolves to Yes."
+  }
+ ],
+ "cursor": "saved-page-2"
+}
